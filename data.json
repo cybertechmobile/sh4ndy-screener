@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 16:48:55 WIB",
+  "last_updated": "2026-12-24 16:43:46 WIB",
   "total_scanned": 103,
   "ihsg": {
     "name": "IHSG",
@@ -7,8 +7,8 @@
     "high": 5241.21,
     "low": 5189.21,
     "close": 5189.21,
-    "prev_close": 5191.83,
-    "change_pct": -0.05
+    "prev_close": 5186.45,
+    "change_pct": 0.05
   },
   "top_10_entry": [
     {
@@ -2850,7 +2850,7 @@
       "category": "IDX Liquid",
       "ema20": 133.0,
       "ema20_status": "sell",
-      "ema50": 133.52,
+      "ema50": 133.5,
       "ema50_status": "strong_sell",
       "rsi": 50.0,
       "rsi_status": "buy",
@@ -2868,9 +2868,9 @@
       "close": 161.0,
       "change_pct": 0.0,
       "category": "IDX Liquid",
-      "ema20": 161.09,
+      "ema20": 161.08,
       "ema20_status": "sell",
-      "ema50": 164.52,
+      "ema50": 164.38,
       "ema50_status": "strong_sell",
       "rsi": 50.0,
       "rsi_status": "buy",
